@@ -154,7 +154,7 @@ int main() {
 
 To compile this program on Linux or macOS systems, you must link the pthread library using `gcc -pthread program.c -o program`. In this example, `local_counter` stays isolated on each thread's private stack, while `shared_counter` lives in shared memory and is protected by `pthread_mutex_t` against race conditions—guaranteeing a final sum of 200,000, though not the execution order between threads. Because `printf` runs after each thread finishes its 100,000 iterations, the first thread to print shows a `shared_counter` snapshot reflecting the combined increments made by both threads up to that point (such as `146056` rather than `1000` or a fixed value), while the final thread to finish observes `200000`.
 
-> **Note:** For a deeper look at locks, race conditions, and semaphores, read [mutex-and-semaphores.md](./mutex-and-semaphores.md).
+> **Note:** For a deeper look at locks, race conditions, and semaphores, read [Mutex and Semaphores](./mutex-and-semaphores.md).
 
 ![Process and Threads Comparison](assets/process-and-threads.jpeg)
 
