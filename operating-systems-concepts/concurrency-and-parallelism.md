@@ -1,0 +1,2 @@
+T anında birden fazla işi eş zamanlı olarak yapmak (fiziksel değil mantıksal olarak) = concurrency
+T adnında birden fazla işi aynı anda paralel olarak fiziksel bir şekilde yapmak(multiple core) = parallelism
