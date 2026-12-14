@@ -21,3 +21,11 @@ Technical notes and practical explorations of operating system fundamentals, syn
 | [Process and Threads](operating-systems-concepts/process-and-threads.md) | Difference between process and threads. Detailed comparison of these two important concepts. |
 | [File descriptors](operating-systems-concepts/file-descriptors-in-linux.md) | Understanding of the philosophy behind the everything is file in linux synonym |
 | [Concurrency and Parallelism](operating-systems-concepts/concurrency-and-parallelism.md) | Difference between concurrency and parallelism |
+
+## Data Structures and Algorithms
+
+Technical notes and practical explorations of data structures and algorithms.
+
+| Topic | Description |
+|---|---|
+| [Binary Search Tree](data-structures-and-algorithms/binary-search-tree.md) | What Is a Binary Search Tree and What Problem Does It Solve? |
